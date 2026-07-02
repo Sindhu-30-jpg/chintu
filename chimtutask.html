@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #container{
+            display: flex;
+            flex-direction:column;
+            justify-content: center;
+            align-items: center;
+            background-color: #9a126d;
+            height: 100vh;
+        }
+        button{
+            width:115px;
+            height:45px;
+            border-radius:7px;
+            margin:10px;
+            cursor: pointer;
+        }
+        #eat{
+            background-color: rgb(42, 6, 93);
+            color:white
+        }
+        #play{
+             background-color: rgba(49, 198, 81, 0.549);
+            color:white
+        }
+        #sleep{
+             background-color: rgb(181, 47, 27);
+            color:white
+        }
+        img{
+            width:300px;
+            height:400px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <img id="dog_image" src="https://cdn-prd.content.metamorphosis.com/wp-content/uploads/sites/2/2020/12/shutterstock_1290320698-2-768x512.jpg"/>
+        <div>
+            <button id="eat" onclick="dogactivity('https://static.vecteezy.com/system/resources/previews/049/816/089/large_2x/golden-retriever-puppy-eating-from-a-bowl-on-a-white-background-adorable-and-hungry-the-pup-is-focused-on-its-meal-creating-a-perfect-image-for-pet-related-content-advertisements-or-products-photo.jpg')">Eat</button>
+            <button id="play" onclick="dogactivity('https://media.tenor.com/fjFefVXbjosAAAAM/funny-dog-dance-dancing-dog.gif')">Play</button>
+            <button id="sleep" onclick="dogactivity('https://www.hartz.com/wp-content/uploads/2023/06/why-is-my-dog-sleeping-so-much-1.jpg')"">Sleep</button>
+        </div>
+    </div>
+
+  <script>
+    function dogactivity(url){
+        //getElementById 
+        let a=document.getElementById('dog_image')
+        a.src=url
+    }
+    
+  </script>
+</body>
+
+</html>
